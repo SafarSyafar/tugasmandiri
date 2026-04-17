@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kontak Saya</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="min-h-screen bg-slate-950 text-white">
+    <div class="max-w-6xl mx-auto px-4 py-10">
+      <div
+        class="bg-gradient-to-r from-blue-700 via-blue-600 to-slate-900 rounded-3xl p-6 sm:p-8 shadow-2xl border border-blue-400/30 mb-8"
+      >
+        <h1 class="text-3xl sm:text-4xl font-extrabold mb-3">Kontak Saya</h1>
+        <p class="text-slate-100 text-base sm:text-lg">
+          Hubungi saya melalui WhatsApp, Instagram, TikTok, atau kirim pesan
+          langsung lewat form di bawah.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div
+          class="bg-slate-900 rounded-3xl p-6 shadow-2xl border border-slate-800"
+        >
+          <h2 class="text-2xl font-bold text-blue-400 mb-6">Media Sosial</h2>
+
+          <div class="space-y-4">
+            <a
+              href="https://wa.me/089677000844"
+              target="_blank"
+              class="flex items-center justify-between bg-slate-800 hover:bg-blue-600 transition rounded-2xl px-5 py-4"
+            >
+              <div>
+                <h3 class="font-bold text-lg">WhatsApp</h3>
+                <p class="text-slate-300 text-sm">
+                  Chat langsung ke WhatsApp saya
+                </p>
+              </div>
+              <span class="text-2xl">📱</span>
+            </a>
+
+            <a
+              href="https://instagram.com/safarsyfar_"
+              target="_blank"
+              class="flex items-center justify-between bg-slate-800 hover:bg-blue-600 transition rounded-2xl px-5 py-4"
+            >
+              <div>
+                <h3 class="font-bold text-lg">Instagram</h3>
+                <p class="text-slate-300 text-sm">
+                  Lihat profil Instagram saya
+                </p>
+              </div>
+              <span class="text-2xl">📷</span>
+            </a>
+
+            <a
+              href="https://www.tiktok.com/@bangmasha_"
+              target="_blank"
+              class="flex items-center justify-between bg-slate-800 hover:bg-blue-600 transition rounded-2xl px-5 py-4"
+            >
+              <div>
+                <h3 class="font-bold text-lg">TikTok</h3>
+                <p class="text-slate-300 text-sm">Kunjungi akun TikTok saya</p>
+              </div>
+              <span class="text-2xl">🎵</span>
+            </a>
+          </div>
+
+          <div
+            class="mt-6 p-4 rounded-2xl bg-slate-800 border border-slate-700"
+          >
+            <p class="text-slate-300 text-sm leading-6">
+              sosmed:
+              <br />
+              <span class="text-blue-400">WhatsApp:</span>
+              https://wa.me/6289677000844
+              <br />
+              <span class="text-blue-400">Instagram:</span>
+              https://instagram.com/safarsyfar_
+              <br />
+              <span class="text-blue-400">TikTok:</span>
+              https://www.tiktok.com/@bangmasha_
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="bg-white text-slate-900 rounded-3xl p-6 shadow-2xl border border-blue-100"
+        >
+          <h2 class="text-2xl font-bold text-blue-700 mb-6">Kirim Pesan</h2>
+
+          <form action="#" method="post" class="space-y-5">
+            <div>
+              <label for="nama" class="block font-semibold mb-2">Nama</label>
+              <input
+                type="text"
+                id="nama"
+                name="nama"
+                placeholder="Masukkan nama Anda"
+                class="w-full rounded-2xl border border-slate-300 px-4 py-3 outline-none focus:border-blue-500"
+                required
+              />
+            </div>
+
+            <div>
+              <label for="email" class="block font-semibold mb-2">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Masukkan email Anda"
+                class="w-full rounded-2xl border border-slate-300 px-4 py-3 outline-none focus:border-blue-500"
+                required
+              />
+            </div>
+
+            <div>
+              <label for="pesan" class="block font-semibold mb-2"
+                >Pesan Anda</label
+              >
+              <textarea
+                id="pesan"
+                name="pesan"
+                rows="5"
+                placeholder="Tulis pesan Anda di sini..."
+                class="w-full rounded-2xl border border-slate-300 px-4 py-3 outline-none focus:border-blue-500 resize-none"
+                required
+              ></textarea>
+            </div>
+
+            <button
+              type="submit"
+              class="w-full bg-blue-600 hover:bg-slate-900 text-white font-bold py-3 rounded-2xl transition"
+            >
+              Kirim
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="mt-8 text-center">
+        <a
+          href="index.html"
+          class="inline-block bg-slate-900 hover:bg-blue-600 transition px-6 py-3 rounded-2xl font-semibold border border-slate-700"
+        >
+          Back
+        </a>
+      </div>
+    </div>
+  </body>
+</html>
